@@ -1,0 +1,11 @@
+c:\users\webkolog\documents\visual studio 2010\Projects\WebkologFileManipulator\WebkologFileManipulator\obj\x86\Debug\WebkologFileManipulator.AboutBox1.resources
+c:\users\webkolog\documents\visual studio 2010\Projects\WebkologFileManipulator\WebkologFileManipulator\obj\x86\Debug\WebkologFileManipulator.Form1.resources
+c:\users\webkolog\documents\visual studio 2010\Projects\WebkologFileManipulator\WebkologFileManipulator\obj\x86\Debug\WebkologFileManipulator.Properties.Resources.resources
+c:\users\webkolog\documents\visual studio 2010\Projects\WebkologFileManipulator\WebkologFileManipulator\obj\x86\Debug\WebkologFileManipulator.csproj.GenerateResource.Cache
+C:\Users\webkolog\Documents\Visual Studio 2010\Projects\WebkologFileManipulator\WebkologFileManipulator\obj\x86\Debug\WebkologFileManipulator.csprojResolveAssemblyReference.cache
+C:\Users\webkolog\Documents\Visual Studio 2010\Projects\WebkologFileManipulator\WebkologFileManipulator\bin\Debug\WebkologFileManipulator.exe
+C:\Users\webkolog\Documents\Visual Studio 2010\Projects\WebkologFileManipulator\WebkologFileManipulator\bin\Debug\WebkologFileManipulator.pdb
+C:\Users\webkolog\Documents\Visual Studio 2010\Projects\WebkologFileManipulator\WebkologFileManipulator\obj\x86\Debug\WebkologFileManipulator.exe
+C:\Users\webkolog\Documents\Visual Studio 2010\Projects\WebkologFileManipulator\WebkologFileManipulator\obj\x86\Debug\WebkologFileManipulator.pdb
+C:\Users\webkolog\Documents\Visual Studio 2010\Projects\WebkologFileManipulator\WebkologFileManipulator\obj\x86\Debug\WebkologFileManipulator.ConfirmationForm.resources
+C:\Users\webkolog\Documents\Visual Studio 2010\Projects\WebkologFileManipulator\WebkologFileManipulator\obj\x86\Debug\WebkologFileManipulator.EditColumns.resources
